@@ -1,0 +1,1 @@
+Simple RCP application to manage image files. 
